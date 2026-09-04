@@ -56,3 +56,153 @@ node server.js
 Este projeto foi desenvolvido como prova de conceito para um **Trabalho de Conclusão de Curso (TCC)** focado no desafio de alinhar IA Generativa com a Lei Geral de Proteção de Dados (LGPD). 
 
 A premissa fundamental provada pelo código é que a adoção de IA por empresas e usuários não precisa significar a renúncia da privacidade se utilizarmos camadas intermediárias (Proxies) guiadas pelos princípios de Privacy by Design.
+
+
+
+
+
+
+ideias : Diferencial 1: IA Educacional
+
+Em vez de apenas dizer:
+
+"CPF detectado"
+
+Seu sistema pode explicar:
+
+"Um CPF pode ser utilizado para validação de identidade em cadastros. Recomenda-se anonimizar os três primeiros e os dois últimos dígitos antes de enviar para ferramentas de IA."
+
+Ou:
+
+"Foi detectada uma chave de API AWS. Caso seja exposta, um invasor poderá consumir recursos pagos, gerar custos financeiros e acessar serviços vinculados."
+
+Isso transforma o projeto de um simples DLP para um Assistente Educacional de Segurança para IA.
+
+Diferencial 2: Classificação de Impacto
+
+Você pode criar uma matriz de risco:
+
+Dado	RiscoNome	Baixo
+Email	Médio
+CPF	Alto
+Token JWT	Crítico
+Chave AWS	Crítico
+
+Depois a IA explica o motivo da classificação.
+
+Isso raramente aparece em projetos open source.
+
+Diferencial 3: LGPD Automatizada
+
+Quando detectar um dado:
+
+Identificar qual categoria da LGPD ele pertence.
+Explicar possíveis impactos.
+Informar necessidade de anonimização.
+
+Exemplo:
+
+Categoria: Dado pessoal.
+ Base legal necessária para tratamento.
+ Recomenda-se anonimização antes do compartilhamento.
+
+Isso aproxima o projeto de compliance.
+
+Diferencial 4: Dashboard Executivo
+
+A maioria dos projetos é técnica.
+
+Você pode criar um dashboard com:
+
+% de prompts com risco.
+Dados mais vazados.
+Departamentos com maior incidência.
+Histórico mensal.
+Score de maturidade em IA.
+
+Isso costuma impressionar bancas.
+
+Diferencial 5: Explicação Baseada em Cenários Reais
+
+Exemplo:
+
+Usuário envia:
+
+Plain Text
+1
+CPF: 123.456.789-00
+Mostrar mais linhas
+
+Seu sistema responde:
+
+Plain Text
+1
+Risco identificado: Alto
+2
+ 
+3
+Possíveis usos indevidos:
+4
+- Fraude cadastral
+5
+- Engenharia social
+6
+- Criação de contas falsas
+7
+- Enriquecimento de bases de dados vazadas
+8
+ 
+9
+Recomendação:
+10
+Utilizar CPF mascarado:
+11
+123.***.***-00
+Mostrar mais linhas
+
+O diferencial não é encontrar o CPF.
+
+O diferencial é explicar o contexto de risco.
+
+Diferencial 6: Score de Consciência do Usuário
+
+Algo que eu não vejo com frequência:
+
+Plain Text
+1
+Usuário: João
+2
+ 
+3
+Últimos 30 dias:
+4
+- 12 prompts enviados
+5
+- 4 continham dados pessoais
+6
+- 1 continha credencial
+7
+ 
+8
+Score de segurança: 72/100
+Mostrar mais linhas
+
+Assim você mede o comportamento do usuário.
+
+Se eu fosse seu orientador...
+
+Eu venderia o TCC assim:
+
+"Sistema Inteligente de Prevenção e Conscientização sobre Vazamento de Dados em Plataformas de Inteligência Artificial Generativa."
+
+Não foque em:
+
+"Interceptar prompts"
+
+porque isso já existe.
+
+Foque em:
+
+"Explicar riscos, educar usuários e apoiar conformidade com LGPD por meio de IA local."
+
+Esse já é um diferencial muito mais forte para uma banca acadêmica.
